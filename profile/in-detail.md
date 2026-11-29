@@ -18,7 +18,7 @@ Mashtabba is "the Twins", the Babylonian name of the star pair that Greeks later
 Paweł names each Sparky generation after a sky object that is also a myth, and a twin pair fits a stereo picture.
 [The edition's own page](https://github.com/Sparky-OS/sparky-stereo-os): what it does for watching, playing, creating and developing, and how it is built.
 
-<a id="lighter-on-your-machine"></a>**Lighter on your machine and on the planet:** every package ships without the comments and notes that programs never read, so the same work takes less processing, less energy and less wear.
+<a id="lighter-on-your-machine"></a>**Lighter on your machine and on the planet:** every package ships without the comments and notes that programs never read, so the same work reads less from the disk: less I/O, less energy and less wear.
 [Measured](https://github.com/Sparky-OS/sparky-stereo-os/blob/main/docs/lean-code-packages.md#why-it-matters) on a 2016 laptop, preparing a program for the compiler takes 2 to 4% less work than with the same files unstripped, and nothing is lost.
 
 <a id="illustrated-architecture-and-repository-guide"></a>**[Illustrated architecture and repository guide](https://github.com/Sparky-OS/sparky-stereo-os/blob/main/docs/architectural-synthesis.md):** the display pipeline, desktop depth, media and system components, with sources, implementation status and an [infographic with a text version](https://github.com/Sparky-OS/sparky-stereo-os/blob/main/docs/architecture-infographic.md); adapted from Daniel's Gemini / NotebookLM research.
